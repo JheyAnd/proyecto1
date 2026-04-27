@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+python-docx
+python-multipart
+cors
+sqlalchemy
+alembic
+psycopg2-binary  # O sqlite si prefieres algo ligero para pruebas

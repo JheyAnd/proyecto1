@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  api:
+    build: .
+    container_name: apa_backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/app
+    environment:
+      - DATABASE_URL=sqlite:///./apa_formatter.db
+    restart: always
+
+# Si en el futuro quieres usar Postgres en lugar de SQLite, 
+# solo tendrías que añadir el servicio aquí.
